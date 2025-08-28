@@ -1,0 +1,1 @@
+Advanced Wazuh Detection Rules
